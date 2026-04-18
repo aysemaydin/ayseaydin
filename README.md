@@ -1,0 +1,2 @@
+# ayseaydin
+Portfolyom
